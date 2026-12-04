@@ -1,0 +1,71 @@
+.guide {background:var(--charcoal);color:var(--ink)}
+.guide .guide-intro {padding-block:clamp(2.25rem,5vw,5rem)}
+.guide h1,.guide h2,.guide h3 {font-family:var(--serif);font-weight:400;letter-spacing:-.035em;text-wrap:balance;line-height:1.08}
+.guide h1 {font-size:clamp(2.7rem,6.2vw,6rem);margin:.4rem 0 1rem}
+.guide h2 {font-size:clamp(2rem,3.7vw,3.55rem);margin:.35rem 0 1.15rem}
+.guide h3 {font-size:clamp(1.48rem,2.6vw,2.25rem);margin:.35rem 0 .65rem}
+.guide p {max-width:70ch;line-height:1.57}
+.guide .guide-lead {color:var(--muted);font-size:clamp(1.08rem,1.4vw,1.35rem);max-width:56ch}
+.guide a {text-underline-offset:.23em}
+.guide a:not(.button):hover {color:var(--ink)}
+.guide .text-link,.guide .guide-links a:not(.button) {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);text-decoration:underline}
+.guide .guide-section {padding-block:clamp(2.1rem,4vw,4.25rem);border-top:1px solid var(--line)}
+.guide .guide-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1.25rem}
+.guide .guide-card {min-width:0;padding:clamp(1rem,2.2vw,1.7rem);background:var(--paper);border:1px solid var(--line)}
+.guide .guide-card :first-child {margin-top:0}
+.guide .guide-card :last-child {margin-bottom:0}
+.guide [hidden] {display:none!important}
+.guide .guide-hero {display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:clamp(1.5rem,5vw,5rem)}
+.guide .guide-hero figure {margin:0;overflow:hidden}
+.guide .guide-hero img {width:100%;height:auto;display:block}
+.guide .guide-links {display:flex;align-items:center;flex-wrap:wrap;gap:.15rem 1.4rem}
+.guide .roast-index {list-style:none;margin:1.5rem 0 0;padding:0;border-top:1px solid var(--line)}
+.guide .roast-index li {border-bottom:1px solid var(--line)}
+.guide .roast-index a {display:grid;grid-template-columns:7.5rem minmax(11rem,1fr) minmax(13rem,1.2fr) 1rem;gap:1rem;align-items:center;padding:.85rem .25rem;color:var(--ink);text-decoration:none}
+.guide .roast-index a:hover,.guide .roast-index a:focus-visible {background:var(--paper)}
+.guide .roast-index strong {font-family:var(--serif);font-size:1.15rem}
+.guide .roast-index .notes {color:var(--muted)}
+.guide .roast-index .level,.guide .roast-index .arrow {color:var(--accent)}
+.guide .lot-profile {display:grid;grid-template-columns:minmax(14rem,.82fr) minmax(0,1.28fr);gap:clamp(1.25rem,5vw,5.5rem);border-top:1px solid var(--line);padding:clamp(1.7rem,3.3vw,3.4rem) 0}
+.guide .lot-profile h3 {margin-top:.6rem}
+.guide .lot-profile dl {margin:1.1rem 0}
+.guide .lot-profile dt {margin-top:.8rem;font-weight:600;color:var(--accent);font-size:.82rem}
+.guide .lot-profile dd {margin:.15rem 0 0;color:var(--muted);line-height:1.4}
+.guide .lot-profile p:first-child {margin-top:0}
+.guide .lot-profile .button {margin-top:.85rem}
+.guide .lot-profile .source {font-size:.94rem}
+.guide .photo-credit {font-size:.88rem;color:var(--muted)}
+@media(max-width:720px) {
+  .guide .guide-hero,.guide .lot-profile {grid-template-columns:1fr}
+  .guide .guide-hero img {max-height:19rem;object-fit:cover}
+  .guide .roast-index a {grid-template-columns:1fr 1rem;gap:.25rem .5rem}
+  .guide .roast-index .notes,.guide .roast-index strong,.guide .roast-index .level {grid-column:1}
+  .guide .roast-index .arrow {grid-column:2;grid-row:1/4}
+  .guide .lot-profile {gap:.4rem}
+  .guide .lot-profile dl {display:grid;grid-template-columns:minmax(6.5rem,auto) 1fr;column-gap:.8rem;row-gap:.35rem}
+  .guide .lot-profile dt,.guide .lot-profile dd {margin:0}
+}
+
+.find-guide .guide-intro {padding-block:clamp(1.6rem,3.5vw,3.7rem) 1rem}
+.find-guide .market-list {padding-top:1.4rem}
+.find-guide .market-list h2 {font-size:clamp(1.7rem,3vw,2.7rem)}
+.find-guide .market-list-day {margin-block:1.5rem}
+.find-guide .market-stop-card h4 {margin:.55rem 0;font:normal clamp(1.3rem,2vw,1.65rem)/1.15 var(--serif)}
+.find-guide .market-stop-card p {margin:.4rem 0}
+.find-guide .local-links {display:flex;align-items:center;flex-wrap:wrap;gap:0 1.25rem}
+.find-guide .guide-card img {display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:1.25rem}
+.find-guide #more-market-days > summary {width:fit-content;cursor:pointer;padding-block:.8rem;color:var(--accent);font-weight:600}
+@media(max-width:720px) {
+  .find-guide .guide-intro {padding-top:1.4rem}
+  .find-guide h1 {font-size:clamp(2rem,7vw,3rem)}
+  .find-guide .market-list-day {margin-block:1rem}
+}
+
+.guide .compare-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.7rem,2vw,1.5rem);margin:1.5rem 0}
+.guide .compare-pair .guide-card {padding:clamp(.8rem,2vw,1.6rem)}
+.guide .compare-pair label {display:block;color:var(--accent);font-weight:bold;margin:0 0 .4rem}
+.guide .compare-pair select {font:inherit;color:var(--ink);background:var(--paper);width:100%;min-width:0;min-height:44px;border:1px solid var(--line);padding:.4rem .25rem}
+.guide .compare-pair dl {margin:.8rem 0}
+.guide .compare-pair dt {color:var(--muted);font-size:.84rem;margin-top:.8rem}
+.guide .compare-pair dd {margin:.15rem 0 0;line-height:1.4;overflow-wrap:anywhere}
+@media(max-width:355px){.guide .compare-pair{grid-template-columns:1fr}}

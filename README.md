@@ -5,6 +5,8 @@ A static HTML, CSS, and JavaScript website, with retail shopping handled by Squa
 ## Pages and code
 
 - `index.html`: homepage, English/Spanish copy, and retail links.
+- `coffee/index.html`: bilingual grower profiles, lot references and direct Square item links. The comparison reads the same profiles as the printed page.
+- `find-us/index.html`: stockist, order options and dated market listings in the initial HTML. After editing the market-dates script referenced by the homepage, run `node tools/render-market-list.mjs` and commit the refreshed HTML. The page advances past closing times in the America/Chicago time zone.
 - `wholesale/index.html`: wholesale interest page and the single Formspree endpoint setting.
 - `styles.css`: shared styles and responsive layouts.
 - `index.js`: shared navigation, language switching, FAQ animation, and shopping analytics.
